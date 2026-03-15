@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planeta Pizzaria | O Sabor de Outro Mundo em Iraquara</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+        .glass { background: rgba(255, 255, 255, 0.95); backdrop-filter: blur(10px); }
+        .hero-bg {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .cta-section {
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-stone-50 text-stone-900">
+
+    <!-- Navegação -->
+    <nav class="fixed w-full z-50 glass border-b border-stone-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex items-center space-x-2">
+                    <span class="text-2xl font-extrabold tracking-tighter text-red-600 font-serif italic">Planeta Pizzaria</span>
+                </div>
+                <div class="hidden md:flex space-x-8 font-medium text-sm uppercase tracking-widest">
+                    <a href="#inicio" class="hover:text-red-600 transition">Início</a>
+                    <a href="#pedidos" class="hover:text-red-600 transition">Pedidos</a>
+                    <a href="#sobre" class="hover:text-red-600 transition">Sobre</a>
+                    <a href="#contato" class="hover:text-red-600 transition">Contato</a>
+                </div>
+                <div class="flex items-center">
+                    <a href="https://wa.me/5575999543856?text=Oi%2C%20gostaria%20de%20fazer%20um%20pedido" target="_blank" class="bg-red-600 text-white px-6 py-2 rounded-full font-bold hover:bg-red-700 transition shadow-lg text-sm">
+                        FAZER PEDIDO
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Secção Hero -->
+    <section id="inicio" class="hero-bg h-screen flex items-center justify-center text-center text-white px-4">
+        <div class="max-w-4xl">
+            <div class="inline-flex items-center space-x-2 bg-white/20 backdrop-blur-md px-4 py-1 rounded-full mb-6">
+                <span class="text-yellow-400 font-bold">★ 4.9</span>
+                <span class="text-sm">A pizzaria favorita de Iraquara</span>
+            </div>
+            <h1 class="text-5xl md:text-7xl font-serif mb-6 drop-shadow-lg">Sabores que Orbitam a Perfeição</h1>
+            <p class="text-xl md:text-2xl mb-10 text-stone-200 max-w-2xl mx-auto leading-relaxed">
+                Massa artesanal, ingredientes frescos e um ambiente acolhedor no coração da Chapada Diamantina.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://wa.me/5575999543856?text=Oi%2C%20gostaria%20de%20fazer%20um%20pedido" target="_blank" class="bg-red-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-red-700 transition shadow-xl">Fazer um Pedido</a>
+                <a href="#sobre" class="bg-transparent border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white/10 transition">Conhecer a Casa</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Barra de Características -->
+    <section class="bg-white py-10 border-b border-stone-100">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mb-3">
+                    <i class="fas fa-utensils text-red-600 text-xl"></i>
+                </div>
+                <h3 class="font-bold">Jantar no Local</h3>
+                <p class="text-xs text-stone-500 italic">Ambiente Familiar & Moderno</p>
+            </div>
+            <div class="flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mb-3">
+                    <i class="fas fa-truck text-red-600 text-xl"></i>
+                </div>
+                <h3 class="font-bold">Delivery</h3>
+                <p class="text-xs text-stone-500 italic">Entregas em toda a região</p>
+            </div>
+            <div class="flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mb-3">
+                    <i class="fas fa-walking text-red-600 text-xl"></i>
+                </div>
+                <h3 class="font-bold">Retirada</h3>
+                <p class="text-xs text-stone-500 italic">Pronto para levar</p>
+            </div>
+            <div class="flex flex-col items-center text-center">
+                <div class="w-12 h-12 bg-red-50 rounded-full flex items-center justify-center mb-3">
+                    <i class="fas fa-parking text-red-600 text-xl"></i>
+                </div>
+                <h3 class="font-bold">Estacionamento</h3>
+                <p class="text-xs text-stone-500 italic">Grátis e fácil acesso</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção de Pedido (CTA Centralizado) -->
+    <section id="pedidos" class="cta-section py-32 text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">Pronto para saborear a melhor pizza?</h2>
+            <p class="text-xl text-stone-300 mb-12 max-w-2xl mx-auto">
+                Peça agora mesmo no conforto da sua casa ou venha nos visitar em Iraquara. Atendimento rápido e direto.
+            </p>
+            
+            <div class="flex flex-col items-center justify-center">
+                <!-- Único Botão de Pedido -->
+                <a href="https://wa.me/5575999543856?text=Oi%2C%20gostaria%20de%20fazer%20um%20pedido" target="_blank" class="w-full md:w-auto bg-red-600 text-white px-12 py-6 rounded-2xl font-bold text-2xl hover:bg-red-700 transition-all flex items-center justify-center gap-4 group shadow-2xl">
+                    <i class="fab fa-whatsapp text-3xl group-hover:scale-110 transition"></i>
+                    Fazer um pedido agora
+                </a>
+            </div>
+            
+            <p class="mt-10 text-stone-400 text-sm italic">
+                <i class="fas fa-info-circle mr-2"></i> Atendimento via WhatsApp para entregas e retiradas.
+            </p>
+        </div>
+    </section>
+
+    <!-- Secção Sobre -->
+    <section id="sobre" class="bg-white py-24 text-stone-900 overflow-hidden border-b border-stone-100">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="rounded-2xl shadow-xl mt-8" alt="Ambiente da Pizzaria">
+                    <img src="https://images.unsplash.com/photo-1534308983496-4fabb1a015ee?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" class="rounded-2xl shadow-xl" alt="Pizza artesanal">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-red-600 text-white p-8 rounded-2xl hidden lg:block shadow-2xl">
+                    <p class="text-3xl font-serif font-bold">4.9/5.0</p>
+                    <p class="text-sm opacity-80 uppercase tracking-widest">Avaliação Google</p>
+                </div>
+            </div>
+            <div>
+                <h2 class="text-4xl font-serif font-bold mb-8 text-stone-900">Onde a tranquilidade encontra o sabor.</h2>
+                <div class="space-y-6 text-stone-600 text-lg leading-relaxed">
+                    <p>A Planeta Pizzaria é o destino ideal para quem busca qualidade e conforto em Iraquara. Criamos um refúgio acolhedor tanto para moradores quanto para os turistas que exploram a beleza da Chapada.</p>
+                    <p>Nosso espaço foi pensado para proporcionar momentos inesquecíveis, com um ambiente tranquilo e moderno, perfeito para reunir amigos ou desfrutar de um jantar calmo em família com deliciosos sucos e sobremesas.</p>
+                    <ul class="grid grid-cols-2 gap-4 mt-8 text-sm font-semibold uppercase tracking-tighter">
+                        <li class="flex items-center space-x-2 text-stone-800"><i class="fas fa-check text-green-500"></i> <span>Massa Artesanal</span></li>
+                        <li class="flex items-center space-x-2 text-stone-800"><i class="fas fa-check text-green-500"></i> <span>Wi-Fi Grátis</span></li>
+                        <li class="flex items-center space-x-2 text-stone-800"><i class="fas fa-check text-green-500"></i> <span>Sucos Naturais</span></li>
+                        <li class="flex items-center space-x-2 text-stone-800"><i class="fas fa-check text-green-500"></i> <span>Espaço Kids</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Secção de Contacto e Mapa -->
+    <section id="contato" class="py-24 bg-stone-50">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-3 gap-12">
+            
+            <div class="space-y-8">
+                <div>
+                    <h3 class="text-2xl font-serif font-bold mb-6">Encontre o Planeta</h3>
+                    <p class="flex items-start space-x-4 text-stone-600">
+                        <i class="fas fa-map-marker-alt text-red-600 mt-1"></i>
+                        <span>Rua pratinha, n 96 - São José<br>Iraquara - BA, 46980-000</span>
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Horário de Funcionamento</h4>
+                    <p class="flex items-center space-x-4 text-stone-600 italic">
+                        <i class="far fa-clock text-red-600"></i>
+                        <span>Das 18:00 às 23:00</span>
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Contacto Direto</h4>
+                    <p class="flex items-center space-x-4 text-stone-600 mb-2">
+                        <i class="fas fa-phone-alt text-red-600"></i>
+                        <span>(75) 99954-3856</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-white p-8 rounded-3xl shadow-sm border border-stone-100">
+                <h3 class="font-bold mb-6 text-xl text-stone-900">Pagamento & Facilidades</h3>
+                <div class="grid grid-cols-1 gap-4 text-stone-600">
+                    <div class="flex items-center space-x-3 bg-stone-50 p-3 rounded-xl">
+                        <i class="fas fa-credit-card text-stone-400"></i>
+                        <span>Cartões de Crédito / Débito</span>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-stone-50 p-3 rounded-xl">
+                        <i class="fas fa-mobile-alt text-stone-400"></i>
+                        <span>Pagamentos via Pix / NFC</span>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-stone-50 p-3 rounded-xl">
+                        <i class="fas fa-child text-stone-400"></i>
+                        <span>Ambiente seguro para crianças</span>
+                    </div>
+                    <div class="flex items-center space-x-3 bg-stone-50 p-3 rounded-xl">
+                        <i class="fas fa-parking text-stone-400"></i>
+                        <span>Fácil estacionamento na rua</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="relative group">
+                <div class="h-full min-h-[300px] bg-stone-200 rounded-3xl overflow-hidden shadow-inner flex items-center justify-center border-4 border-white shadow-xl">
+                    <div class="text-center p-8">
+                        <i class="fas fa-map-marked-alt text-5xl text-stone-400 mb-4"></i>
+                        <p class="text-stone-500 font-medium">Veja como chegar no Google Maps</p>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Planeta+Pizzaria+Iraquara+Bahia" target="_blank" class="mt-4 inline-block text-red-600 font-bold hover:underline">Ver Localização ↗</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="bg-red-600 py-16 text-white">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h2 class="text-4xl font-serif font-bold italic mb-6">Planeta Pizzaria</h2>
+            <div class="flex justify-center mb-8">
+                <a href="https://wa.me/5575999543856?text=Oi%2C%20gostaria%20de%20fazer%20um%20pedido" target="_blank" class="bg-white/10 hover:bg-white/20 p-4 rounded-full transition-all">
+                    <i class="fab fa-whatsapp text-3xl"></i>
+                </a>
+            </div>
+            <p class="text-red-100 text-lg italic font-medium mb-4">"O sabor de outro mundo, bem aqui na Chapada."</p>
+            <div class="mt-8 pt-8 border-t border-red-500/30">
+                <p class="text-red-200 text-xs uppercase tracking-[0.3em]">Iraquara - Bahia - 2024</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante de Pedido -->
+    <a href="https://wa.me/5575999543856?text=Oi%2C%20gostaria%20de%20fazer%20um%20pedido" target="_blank" class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl hover:bg-green-600 transition-all z-50">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
